@@ -1,0 +1,30 @@
+{
+  "name": "@roni-ai/repo-connector-stripe",
+  "version": "0.1.0",
+  "description": "Stripe Connector - Payments",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@roni-ai/shared-contracts": "workspace:*",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^2.0.0",
+    "eslint": "^9.0.0",
+    "tsx": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
